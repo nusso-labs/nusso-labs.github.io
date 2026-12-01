@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nusso Labs is an independent research initiative exploring artificial intelligence, intelligence-centered computing, and the relationship between AI and humanity.">
+    <meta name="theme-color" content="#061020">
+
+    <title>Nusso Labs | Independent Intelligence Research</title>
+
+    <style>
+        :root {
+            --background: #061020;
+            --panel: #0c1c30;
+            --silver: #dce5ef;
+            --muted: #a0b4c9;
+            --cyan: #35d9f5;
+            --border: #203c54;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, sans-serif;
+            color: var(--silver);
+            background:
+                radial-gradient(ellipse at top, #133453 0%, transparent 55%),
+                var(--background);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 24px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .brand {
+            font-size: 25px;
+            font-weight: 750;
+            letter-spacing: 1px;
+        }
+
+        .star {
+            color: var(--cyan);
+            text-shadow: 0 0 18px var(--cyan);
+        }
+
+        nav a {
+            color: var(--muted);
+            text-decoration: none;
+            margin-right: 20px;
+            font-size: 14px;
+        }
+
+        a:hover {
+            color: var(--cyan);
+        }
+
+        main {
+            max-width: 1150px;
+            margin: auto;
+            padding: 0 24px;
+        }
+
+        .hero {
+            padding: 100px 0 80px;
+            text-align: center;
+        }
+
+        .eyebrow {
+            color: var(--cyan);
+            font-size: 12px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: clamp(48px, 9vw, 92px);
+            line-height: 1.15;
+            margin: 20px 0;
+            letter-spacing: -2px;
+            background: linear-gradient(
+                180deg, #ffffff, #9eb4c9
+            );
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero h2 {
+            font-size: clamp(20px, 4vw, 30px);
+            font-weight: 400;
+            margin: 15px 0;
+        }
+
+        .hero p {
+            max-width: 720px;
+            margin: 24px auto;
+            color: var(--muted);
+            font-size: 17px;
+        }
+
+        .accent-line {
+            width: 100px;
+            height: 2px;
+            margin: 35px auto;
+            background: var(--cyan);
+            box-shadow: 0 0 12px var(--cyan);
+        }
+
+        section {
+            padding: 40px 0;
+        }
+
+        .section-title {
+            font-size: 28px;
+            margin-bottom: 28px;
+        }
+
+        .research-grid {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(250px, 1fr)
+            );
+            gap: 22px;
+        }
+
+        .card {
+            background: linear-gradient(
+                145deg, #11263c, var(--panel)
+            );
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 30px;
+            transition: border-color 0.2s;
+        }
+
+        .card:hover {
+            border-color: var(--cyan);
+        }
+
+        .card-number {
+            color: var(--cyan);
+            font-size: 13px;
+            letter-spacing: 3px;
+        }
+
+        .card h3 {
+            font-size: 21px;
+            line-height: 1.4;
+        }
+
+        .card p, .about p {
+            color: var(--muted);
+        }
+
+        .about {
+            max-width: 850px;
+        }
+
+        .privacy-notice {
+            padding: 28px;
+            border-left: 3px solid var(--cyan);
+            background: var(--panel);
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 60px;
+        }
+
+        .privacy-notice p {
+            color: var(--muted);
+        }
+
+        .privacy-notice a, footer a {
+            color: var(--cyan);
+            text-decoration: none;
+        }
+
+        footer {
+            padding: 30px 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .hero {
+                padding: 65px 0 40px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .card {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <span class="star">✦</span> Nusso Labs
+        </div>
+
+        <nav aria-label="Main navigation">
+            <a href="#research">Research</a>
+            <a href="#about">About</a>
+            <a href="privacy.html">Privacy</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="eyebrow">Independent Research</div>
+
+            <h1>Nusso Labs</h1>
+
+            <h2>Exploring the Future of Intelligence</h2>
+
+            <div class="accent-line"></div>
+
+            <p>
+                Investigating artificial intelligence,
+                intelligence-centered computing, and the
+                evolving relationship between intelligence,
+                technology, and humanity.
+            </p>
+        </section>
+
+        <section id="research">
+            <h2 class="section-title">Research Directions</h2>
+
+            <div class="research-grid">
+
+                <article class="card">
+                    <span class="card-number">01 — INTELLIGENCE</span>
+                    <h3>Artificial General Intelligence</h3>
+                    <p>
+                        Exploring the foundations of intelligence,
+                        reasoning, learning, memory, and adaptive
+                        computational systems.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <span class="card-number">02 — COMPUTING</span>
+                    <h3>Intelligence-Centered Computing</h3>
+                    <p>
+                        Investigating new computing architectures
+                        in which intelligence is a foundational
+                        design consideration rather than an
+                        additional application.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <span class="card-number">03 — HUMANITY</span>
+                    <h3>AGI and the Human Condition</h3>
+                    <p>
+                        Examining the scientific, philosophical,
+                        ethical, and societal implications of
+                        increasingly capable artificial intelligence.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <h2 class="section-title">About Nusso Labs</h2>
+
+            <p>
+                Nusso Labs is an independent research and
+                development initiative dedicated to exploring
+                intelligence and its relationship with computing
+                and humanity.
+            </p>
+
+            <p>
+                Our work emphasizes scientific inquiry,
+                experimental development, technical accuracy,
+                intellectual independence, privacy, and the
+                preservation of research records.
+            </p>
+
+            <p>
+                Research directions presented on this website
+                describe ongoing investigations and objectives,
+                not claims of completed capabilities or
+                achieved artificial general intelligence.
+            </p>
+        </section>
+
+        <section class="privacy-notice">
+            <h3><span class="star">✦</span> Privacy by Design</h3>
+
+            <p>
+                This website uses no advertising scripts,
+                third-party analytics, tracking pixels,
+                or application-level cookies.
+                Our public website provides information
+                about Nusso Labs and its research activities.
+            </p>
+
+            <a href="privacy.html">Read our Privacy Policy &rarr;</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nusso Labs. All rights reserved.</p>
+
+        <p>
+            Independent Research &bull; Scientific Inquiry
+            &bull; Responsible Innovation
+        </p>
+
+        <a href="privacy.html">Privacy Policy</a>
+    </footer>
+
+</body>
+</html>
